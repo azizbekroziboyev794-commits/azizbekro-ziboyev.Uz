@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AzizbekMath - Matematika sayti</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            margin: 0;
+            background: #f4f7fa;
+            color: #222;
+        }
+        header {
+            background: #0052cc;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        nav {
+            background: #003d99;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            display: block;
+        }
+        nav a:hover {
+            background: #004fbf;
+        }
+        main {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #0052cc;
+        }
+        footer {
+            background: #003d99;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 40px;
+        }
+        .lesson {
+            background: #f0f6ff;
+            border-left: 5px solid #0052cc;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+        .lesson:hover {
+            background: #e6f0ff;
+        }
+        .btn {
+            background: #0052cc;
+            color: white;
+            padding: 10px 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #003d99;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📘 AzizbekMath - Matematika olamiga xush kelibsiz!</h1>
+        <p>O‘rgan, hisobla va muvaffaqiyat sari qadam tashla!</p>
+    </header>
+
+    <nav>
+        <a href="#">Bosh sahifa</a>
+        <a href="#">Funksiyalar</a>
+        <a href="#">Trigonometriya</a>
+        <a href="#">Testlar</a>
+        <a href="#">Kontakt</a>
+    </nav>
+
+    <main>
+        <h2>🎓 Bugungi mavzu: Funksiyaning o‘sish va kamayish oraliqlari</h2>
+        <div class="lesson">
+            <p><strong>Funksiya</strong> — bu har bir argumentga yagona qiymat mos qo‘yuvchi qonuniyat.</p>
+            <p>Funksiyaning <em>o‘sish oralig‘i</em> — bu oraliqda x o‘sganda, f(x) ham o‘sadi.</p>
+            <p><em>Kamayish oralig‘i</em> — bu oraliqda x o‘sganda, f(x) kamayadi.</p>
+        </div>
+
+        <h2>🧮 Misol:</h2>
+        <div class="lesson">
+            <p>Berilgan: f(x) = x² - 4x + 3</p>
+            <p>Hosila topamiz: f′(x) = 2x - 4</p>
+            <p>f′(x) = 0 → x = 2</p>
+            <p>➡ f(x) <strong>kamayadi</strong> oraliqda (-∞; 2)</p>
+            <p>➡ f(x) <strong>o‘sadi</strong> oraliqda (2; +∞)</p>
+        </div>
+
+        <button class="btn" onclick="alert('Ajoyib! Siz darsni o‘rgandingiz 👏')">Tushundim ✅</button>
+    </main>
+
+    <footer>
+        <p>© 2025 AzizbekMath | Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
